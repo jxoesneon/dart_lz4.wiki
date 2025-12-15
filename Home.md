@@ -1,8 +1,8 @@
 # dart_lz4 wiki
 
 - Published package: dart_lz4
-- Repository: https://github.com/jxoesneon/lz4
-- GitHub Pages: https://jxoesneon.github.io/lz4/
+- Repository: https://github.com/jxoesneon/dart_lz4
+- GitHub Pages: https://jxoesneon.github.io/dart_lz4/
 
 ## Status
 
